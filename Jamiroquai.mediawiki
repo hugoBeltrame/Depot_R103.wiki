@@ -1,5 +1,5 @@
 = Jamiroquai =
-<img src="https://raw.githubusercontent.com/hugoBeltrame/DepotCoursInfo/main/images/Jamiroquai-logo.png" alt="Jay Kay sur scène" width="450">
+<img src="https://raw.githubusercontent.com/hugoBeltrame/DepotCoursInfo/main/images/Jamiroquai-logo.png" alt="Jay Kay sur scène" width="225">
 
 Jamiroquai est un groupe britannique formé en 1992
 à Londres. Il est principalement associé au funk,
